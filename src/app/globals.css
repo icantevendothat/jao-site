@@ -1,30 +1,27 @@
-@import url('https://use.typekit.net/bic7mgl.css');
 @import "tailwindcss";
 
-:root {
-  --foreground: white;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground: white;
+@keyframes scrollUp {
+  0% {
+    transform: translateY(0%);
+  }
+  100% {
+    transform: translateY(-50%);
   }
 }
 
-body {
-  background: transparent;
-  -webkit-background-size: cover;
-  -moz-background-size: cover;
-  -o-background-size: cover;
-  background-size: contain;
-  font-family: "big-caslon-fb", serif;
-  font-weight: 400;
-  font-style: italic;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  overflow: hidden;
+@keyframes scrollDown {
+  0% {
+    transform: translateY(-50%);
+  }
+  100% {
+    transform: translateY(0%);
+  }
 }
 
-body::-webkit-scrollbar {
-  display: none;
+.animate-scroll-up {
+  animation: scrollUp 28s linear infinite;
+}
+
+.animate-scroll-down {
+  animation: scrollDown 28s linear infinite;
 }
