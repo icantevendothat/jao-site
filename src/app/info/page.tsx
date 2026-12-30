@@ -14,14 +14,20 @@ export default function InfoPage() {
         <p>
           CONTACT:{' '}
           <a href="mailto:justin@oleary.com" className="underline">
-            JUSTIN@OLEARY.COM
+            DEEPFRIEDWEDDINGDRESS@GMAIL.COM
+          </a>
+        </p>
+        <p>
+          {' '}
+          <a href="https://www.instagram.com/deepfried_weddingdress4/" className="underline">
+            @DEEPFRIED_WEDDINGDRESS4
           </a>
         </p>
         <div className="w-full max-w-xs overflow-hidden bg-neutral-900">
           <img
             src="/media/IMG_0241.jpeg"
             alt="tattoo"
-            className="h-auto w-full object-cover"
+            // className="h-auto w-full object-cover"
           />
         </div>
       </div>
