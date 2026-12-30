@@ -1,5 +1,14 @@
 @import "tailwindcss";
 
+* {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+*::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
 @keyframes scrollUp {
   0% {
     transform: translateY(0%);
@@ -19,9 +28,35 @@
 }
 
 .animate-scroll-up {
-  animation: scrollUp 28s linear infinite;
+  animation: scrollUp 80s linear infinite;
 }
 
 .animate-scroll-down {
-  animation: scrollDown 28s linear infinite;
+  animation: scrollDown 85s linear infinite;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-scroll-left {
+  animation: scroll-left 28s linear infinite;
+}
+
+.animate-scroll-right {
+  animation: scroll-right 28s linear infinite;
 }

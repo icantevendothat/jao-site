@@ -90,4 +90,117 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     caption: 'Look 02',
     taggedProductSlug: 'hoodie',
   },
+  {
+    id: 'g4',
+    image: 'media/IMG_0926.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'short',
+  },
+  {
+    id: 'g5',
+    image: 'media/IMG_0928.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'short',
+  },
+  {
+    id: 'g6',
+    image: 'media/IMG_0930.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'short',
+  },
+  {
+    id: 'g7',
+    image: 'media/IMG_0931.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'short',
+  },
+  {
+    id: 'g8',
+    image: 'media/IMG_0934.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'short',
+  },
+  {
+    id: 'g9',
+    image: 'media/IMG_1506.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'short',
+  },
+  {
+    id: 'g10',
+    image: 'media/IMG_1508.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'short',
+  },
+  {
+    id: 'g11',
+    image: 'media/IMG_1510.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'short',
+  },
+  {
+    id: 'g12',
+    image: 'media/IMG_3182.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'pant',
+  },
+  {
+    id: 'g13',
+    image: 'media/IMG_3238.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'pant',
+  },
+  {
+    id: 'g14',
+    image: 'media/IMG_3248.JPG',
+    caption: 'Look 02',
+    taggedProductSlug: 'pant',
+  },
+  {
+    id: 'g15',
+    image: 'media/IMG_7089.PNG',
+    caption: 'Look 02',
+    taggedProductSlug: 'hoodie',
+  },
+  {
+    id: 'g16',
+    image: 'media/IMG_7093.PNG',
+    caption: 'Look 02',
+    taggedProductSlug: 'hoodie',
+  },
+  {
+    id: 'g17',
+    image: 'media/IMG_9465.PNG',
+    caption: 'Look 02',
+    taggedProductSlug: 'pant',
+  },
+  {
+    id: 'g18',
+    image: 'media/IMG_9469.PNG',
+    caption: 'Look 02',
+    taggedProductSlug: 'pant',
+  },
+  {
+    id: 'g19',
+    image: 'media/IMG_9783.PNG',
+    caption: 'Look 02',
+    taggedProductSlug: 'pant',
+  }
 ];
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+
+ 
+
+ 
